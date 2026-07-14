@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melisa — Desarrolladora de software</title>
+<meta name="description" content="Portafolio de Melisa, desarrolladora de software especializada en sistemas backend, integraciones y aplicaciones .NET.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="scanline" aria-hidden="true"></div>
+
+<header class="topbar">
+  <span class="prompt">melisa@dev<span class="prompt-sep">:</span>~$</span>
+  <nav class="topnav">
+    <a href="#about">sobre-mi</a>
+    <a href="#projects">proyectos</a>
+    <a href="#contact">contacto</a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="status-line">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="status-text">disponible para nuevos proyectos</span>
+    </div>
+    <h1 class="hero-title">Melisa<span class="cursor" aria-hidden="true">_</span></h1>
+    <p class="hero-role">Desarrolladora de software · sistemas backend &amp; integraciones</p>
+    <p class="hero-desc">
+      Diseño y mantengo aplicaciones que otras personas dependen para su trabajo diario:
+      lógica de negocio compleja, integraciones entre sistemas y datos que tienen que
+      cuadrar siempre, no la mayoría de las veces.
+    </p>
+    <div class="hero-links">
+      <a class="btn btn-primary" href="#projects">Ver proyectos</a>
+      <a class="btn btn-ghost" href="#contact">Hablemos</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <p class="log-tag">// 01 — sobre-mi</p>
+    <h2 class="section-title">Cómo trabajo</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          Me especializo en construir y mantener sistemas donde la fiabilidad importa más
+          que la novedad: aplicaciones con múltiples roles de usuario, reglas de acceso
+          detalladas y datos que vienen de más de una fuente y tienen que terminar
+          coincidiendo.
+        </p>
+        <p>
+          Trabajo cómoda tanto en el detalle —una condición mal ordenada que rompe un permiso—
+          como en el conjunto: cómo se comunican el frontend, la base de datos y los sistemas
+          externos entre sí.
+        </p>
+        <p>
+          Edita este texto con tu propia historia: dónde trabajas, qué tipo de problemas
+          te gusta resolver y qué te diferencia.
+        </p>
+      </div>
+      <ul class="stack-list" aria-label="Tecnologías">
+        <li><span class="stack-label">backend</span><span class="stack-value">C# · ASP.NET · Web Forms</span></li>
+        <li><span class="stack-label">datos</span><span class="stack-value">SQL Server · T-SQL</span></li>
+        <li><span class="stack-label">integraciones</span><span class="stack-value">SAP · SMTP · EPPlus</span></li>
+        <li><span class="stack-label">frontend</span><span class="stack-value">JavaScript · HTML · CSS</span></li>
+        <li><span class="stack-label">control de versiones</span><span class="stack-value">Git</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <p class="log-tag">// 02 — proyectos</p>
+    <h2 class="section-title">Cosas que he construido</h2>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-index">01</span>
+          <span class="project-status">producción</span>
+        </div>
+        <h3>Nombre del proyecto</h3>
+        <p>
+          Describe en 2-3 líneas el problema que resolvía, quién lo usaba y qué hiciste
+          técnicamente. Sé específica: menciona una decisión de diseño real.
+        </p>
+        <ul class="project-tags">
+          <li>ASP.NET</li>
+          <li>SQL Server</li>
+          <li>SAP</li>
+        </ul>
+        <a class="project-link" href="#" target="_blank" rel="noopener">Ver repositorio →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-index">02</span>
+          <span class="project-status">personal</span>
+        </div>
+        <h3>Nombre del proyecto</h3>
+        <p>
+          Describe el problema, la motivación y el resultado. Si tiene demo en vivo,
+          enlázalo aquí también.
+        </p>
+        <ul class="project-tags">
+          <li>Flutter</li>
+          <li>Dart</li>
+          <li>API REST</li>
+        </ul>
+        <a class="project-link" href="#" target="_blank" rel="noopener">Ver repositorio →</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-head">
+          <span class="project-index">03</span>
+          <span class="project-status">en curso</span>
+        </div>
+        <h3>Nombre del proyecto</h3>
+        <p>
+          Un tercer proyecto o un enlace a tu perfil de GitHub si prefieres no listar
+          proyectos concretos todavía.
+        </p>
+        <ul class="project-tags">
+          <li>JavaScript</li>
+          <li>Node.js</li>
+        </ul>
+        <a class="project-link" href="#" target="_blank" rel="noopener">Ver repositorio →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-contact">
+    <p class="log-tag">// 03 — contacto</p>
+    <h2 class="section-title">Escríbeme</h2>
+    <p class="contact-desc">
+      La forma más directa de contactar es por email. También puedes encontrarme en
+      GitHub y LinkedIn.
+    </p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:tu-email@ejemplo.com">
+        <span class="contact-label">email</span>
+        <span class="contact-value">tu-email@ejemplo.com</span>
+      </a>
+      <a class="contact-link" href="https://github.com/tu-usuario" target="_blank" rel="noopener">
+        <span class="contact-label">github</span>
+        <span class="contact-value">github.com/tu-usuario</span>
+      </a>
+      <a class="contact-link" href="https://linkedin.com/in/tu-usuario" target="_blank" rel="noopener">
+        <span class="contact-label">linkedin</span>
+        <span class="contact-value">linkedin.com/in/tu-usuario</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Melisa</span>
+  <span class="footer-sep">·</span>
+  <span>construido con HTML, CSS y JS</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
