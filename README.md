@@ -35,10 +35,10 @@ y visita `http://localhost:8000`.
 ## Publicar en GitHub Pages
 
 1. Crea un repositorio nuevo en GitHub (por ejemplo, `tu-usuario.github.io` si quieres que sea tu página raíz, o cualquier otro nombre para un proyecto normal).
-2. Conecta este repositorio local con el remoto:
+2. Conecta este repositorio local con el remoto (sustituye `tu-repositorio` por el nombre que le des en GitHub):
 
    ```bash
-   git remote add origin https://github.com/tu-usuario/tu-repositorio.git
+   git remote add origin https://github.com/melisahilario/tu-repositorio.git
    git branch -M main
    git push -u origin main
    ```
@@ -46,5 +46,5 @@ y visita `http://localhost:8000`.
 3. En GitHub, ve a **Settings → Pages**.
 4. En "Source", selecciona la rama `main` y la carpeta `/ (root)`.
 5. Guarda. En un par de minutos tu página estará publicada en:
-   - `https://tu-usuario.github.io/` (si el repo se llama `tu-usuario.github.io`), o
-   - `https://tu-usuario.github.io/tu-repositorio/` (para cualquier otro nombre de repo).
+   - `https://melisahilario.github.io/` (si creas un repo llamado exactamente `melisahilario.github.io`), o
+   - `https://melisahilario.github.io/tu-repositorio/` (para cualquier otro nombre de repo).
